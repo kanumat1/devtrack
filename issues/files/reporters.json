@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "Kanika Mathur",
+        "email": "kanika.mathur@xyz.com",
+        "team": "Hikings"
+    },
+    {
+        "id": 2,
+        "name": "shreya",
+        "email": "shreya@xyz.com",
+        "team": "Rhythym"
+    },
+    {
+        "id": 3,
+        "name": "mitesh",
+        "email": "mitesh@xyz.com",
+        "team": "FrontEnd"
+    }
+]
